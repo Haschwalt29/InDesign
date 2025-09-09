@@ -1,0 +1,35 @@
+{
+  "name": "Default Template",
+  "description": "Default styles for headings and paragraphs",
+  "version": "1.0.0",
+  "defaultParagraphStyle": "paragraph",
+  "defaultHeadingStyle": "heading1",
+  "styles": {
+    "heading1": {
+      "font": { "family": "Arial", "style": "Bold", "size": 24 },
+      "textColor": { "red": 0, "green": 0, "blue": 0, "alpha": 1 },
+      "backgroundColor": { "red": 1, "green": 1, "blue": 1, "alpha": 0 },
+      "spacing": { "before": 18, "after": 12, "left": 0, "right": 0, "leading": 1.2 },
+      "alignment": "left",
+      "hasNumbering": false,
+      "numberingFormat": "",
+      "numberingStart": 1,
+      "hasBorder": false,
+      "borderWidth": 0,
+      "borderColor": { "red": 0, "green": 0, "blue": 0, "alpha": 1 }
+    },
+    "paragraph": {
+      "font": { "family": "Arial", "style": "Regular", "size": 12 },
+      "textColor": { "red": 0, "green": 0, "blue": 0, "alpha": 1 },
+      "backgroundColor": { "red": 1, "green": 1, "blue": 1, "alpha": 0 },
+      "spacing": { "before": 0, "after": 6, "left": 0, "right": 0, "leading": 1.15 },
+      "alignment": "justify",
+      "hasNumbering": false,
+      "numberingFormat": "",
+      "numberingStart": 1,
+      "hasBorder": false,
+      "borderWidth": 0,
+      "borderColor": { "red": 0, "green": 0, "blue": 0, "alpha": 1 }
+    }
+  }
+}
